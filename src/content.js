@@ -384,7 +384,7 @@ export const content = {
         // Text provided by Joel; skills translated like the other Spanish entries.
         role: 'Vendedor de Temporada – Departamento de Juguetería',
         org: 'Grupo Aliss',
-        period: 'Nov 2026 – Dec 2026',
+        period: 'Nov 2026 – Dic 2026',
         type: 'Contrato temporal, presencial',
         location: 'Ulloa, Heredia',
         highlights: [
