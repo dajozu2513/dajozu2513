@@ -33,7 +33,7 @@ Heredia, Costa Rica · Open to work: on-site, hybrid, or remote · [View my port
 **Education:**
 
 - Bachelor's Degree, Information Systems Engineering — Universidad Nacional de Costa Rica (UNA) · Feb 2022 – May 2028, in progress
-- Associate's Degree, Application Programming — UNA · Feb 2022 – May 2026
+- Associate's Degree (Diploma), Application Programming — UNA · Feb 2022 – May 2026
 - Technical Degree, Software Development — Colegio Técnico Profesional Mercedes Norte · Jan 2019 – Dec 2021
 - High School Diploma — Colegio Técnico Profesional Mercedes Norte · Dec 2021
 
@@ -41,7 +41,7 @@ Heredia, Costa Rica · Open to work: on-site, hybrid, or remote · [View my port
 
 **Experience:**
 
-- **Seasonal Sales Associate – Toy Department** — Grupo Aliss · Nov 2026 – Present<br>
+- **Seasonal Sales Associate – Toy Department** — Grupo Aliss · Nov 2026 – Dec 2026<br>
   Provide customer service and product guidance in the toy department during the holiday peak season.
 - **Collections Agent** — Bill Gosling Outsourcing · Sep 2026 – Oct 2026<br>
   Communicated daily in English with customers of a U.S.-based lending client, negotiating payment arrangements.
@@ -140,7 +140,7 @@ Heredia, Costa Rica · Disponible para trabajar: presencial, híbrido o remoto �
 
 **Experiencia:**
 
-- **Vendedor de Temporada – Departamento de Juguetería** — Grupo Aliss · Nov 2026 – Actualidad<br>
+- **Vendedor de Temporada – Departamento de Juguetería** — Grupo Aliss · Nov 2026 – Dic 2026<br>
   Atiendo y asesoro a clientes en el departamento de juguetería durante la temporada alta navideña.
 - **Agente de cobros** — Bill Gosling Outsourcing · Sep 2026 – Oct 2026<br>
   Me comuniqué a diario en inglés con clientes de una empresa de préstamos de Estados Unidos, negociando acuerdos de pago.
