@@ -62,13 +62,13 @@ export const content = {
       {
         role: 'Seasonal Sales Associate – Toy Department',
         org: 'Grupo Aliss',
-        period: 'Nov 2026 – Present',
+        period: 'Nov 2026 – Dec 2026',
         type: 'Temporary contract, on-site',
         location: 'Ulloa, Heredia',
         highlights: [
-          'Provide customer service and product guidance in the toy department during the holiday peak season.',
-          'Manage stockroom operations, inventory control, and product labeling.',
-          'Maintain visual merchandising standards to keep the sales floor organized and presentable.',
+          'Provided customer service and product guidance in the toy department during the holiday peak season.',
+          'Managed stockroom operations, inventory control, and product labeling.',
+          'Maintained visual merchandising standards to keep the sales floor organized and presentable.',
         ],
         skills: ['Customer Service', 'Inventory Management', 'Visual Merchandising', 'Teamwork'],
       },
@@ -76,7 +76,6 @@ export const content = {
         role: 'Collections Agent',
         org: 'Bill Gosling Outsourcing',
         period: 'Sep 2026 – Oct 2026',
-        // Contract type as on Joel's LinkedIn ("Contrato temporal").
         type: 'Temporary contract, on-site',
         location: 'Belén, Heredia',
         highlights: [
@@ -90,7 +89,6 @@ export const content = {
         role: 'Full-Stack Developer & Scrum Master',
         org: 'Ministerio de Salud de Costa Rica',
         period: 'Feb 2025 – Jun 2026',
-        // Contract type as on Joel's LinkedIn ("Contrato de formación").
         type: 'Apprenticeship contract',
         location: 'Heredia',
         highlights: [
@@ -111,7 +109,6 @@ export const content = {
         role: 'NetOps & DevOps Intern',
         org: 'Neustar, Inc.',
         period: 'Oct 2021 – Dec 2021',
-        // Contract type as on Joel's LinkedIn ("Contrato de prácticas").
         type: 'Internship contract',
         location: 'Heredia',
         highlights: [
@@ -247,15 +244,13 @@ export const content = {
         institution: 'Universidad Nacional de Costa Rica (UNA)',
         degrees: [
           { name: "Bachelor's Degree, Information Systems Engineering", period: 'Feb 2022 – May 2028', status: 'In progress' },
-          { name: "Associate's Degree, Application Programming", period: 'Feb 2022 – May 2026' },
+          { name: "Associate's Degree (Diploma), Application Programming", period: 'Feb 2022 – May 2026' },
         ],
       },
       {
         institution: 'Colegio Técnico Profesional Mercedes Norte',
         degrees: [
           { name: 'Technical Degree, Software Development', period: 'Jan 2019 – Dec 2021' },
-          // From Joel's diploma: "Bachiller en Educación Media". Dated Dec 2021, the end of
-          // his studies, at Joel's request (the diploma itself was issued in January 2022).
           { name: 'High School Diploma', period: 'Dec 2021' },
         ],
       },
@@ -389,13 +384,13 @@ export const content = {
         // Text provided by Joel; skills translated like the other Spanish entries.
         role: 'Vendedor de Temporada – Departamento de Juguetería',
         org: 'Grupo Aliss',
-        period: 'Nov 2026 – Actualidad',
+        period: 'Nov 2026 – Dec 2026',
         type: 'Contrato temporal, presencial',
         location: 'Ulloa, Heredia',
         highlights: [
-          'Atiendo y asesoro a clientes en el departamento de juguetería durante la temporada alta navideña.',
-          'Gestiono la bodega, el control de inventario y el etiquetado de productos.',
-          'Mantengo los estándares de exhibición para que el piso de ventas se vea ordenado y presentable.',
+          'Atendí y asesoré a clientes en el departamento de juguetería durante la temporada alta navideña.',
+          'Gestioné la bodega, el control de inventario y el etiquetado de productos.',
+          'Mantuve los estándares de exhibición para que el piso de ventas se viera ordenado y presentable.',
         ],
         skills: ['Servicio al cliente', 'Gestión de inventario', 'Exhibición comercial', 'Trabajo en equipo'],
       },
